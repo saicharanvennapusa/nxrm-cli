@@ -1,0 +1,33 @@
+# Compiled binaries.
+#
+# These are build outputs, not sources: they are large (~9 MB each), they are
+# platform-specific, and a committed binary goes stale silently the moment the
+# source changes. Release binaries belong on GitHub Releases, not in git.
+/nxrm
+/bin/
+/dist/
+
+# "go build" with no -o writes a binary named after the package directory.
+/cmd/nxrm/nxrm
+/testserver/testserver
+
+# Test and coverage output.
+*.test
+*.out
+coverage.txt
+
+# Scratch space for generated scripts, notes and staging areas. Not part of the
+# published project.
+.claude-archive/
+
+# Editor and OS noise.
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# Never commit a real credential. nxrm writes ~/.npmrc and ~/.nxrm/config
+# outside the repo, but a stray copy in a working tree is exactly the accident
+# this tool exists to prevent, so it is ignored here too.
+.npmrc
+.nxrm/
